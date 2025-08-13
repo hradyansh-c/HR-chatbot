@@ -1,0 +1,141 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - employee_id
+  - documents
+  - training
+  - it_support
+  - work_schedule
+  - orientation
+  - company_policies
+  - payroll
+  - leave
+  - hr_portal
+
+responses:
+  utter_greet:
+  - text: "Hey! How are you?"
+
+  utter_cheer_up:
+  - text: "Here is something to cheer you up:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_did_that_help:
+  - text: "Did that help you?"
+
+  utter_happy:
+  - text: "Great, carry on!"
+
+  utter_goodbye:
+  - text: "Bye"
+
+  utter_iamabot:
+  - text: "I am a bot, powered by Rasa."
+
+  utter_payroll:
+  - text: "Yes, based on performance. Details are in the HR portal."
+
+  utter_employee_id/ask_get_timing:
+  - text: "You will receive your employee ID and login credentials on your first working day during onboarding."
+
+  utter_employee_id/ask_collection_method:
+  - text: "Your ID card will be issued by HR during your first in-office visit."
+
+  utter_employee_id/ask_report_lost:
+  - text: " Please report the lost ID to HR immediately. A replacement can be issued upon request."
+
+  utter_documents/ask_required_docs:
+  - text: "Bring your ID proof, academic certificates, bank details, and photographs."
+
+  utter_documents/ask_submission_method:
+  - text: "Yes, you can upload them via the HR portal. Details are in your welcome mail."
+
+  utter_documents/ask_upload_issue:
+  - text: "Try compressing the files. If it fails again, contact HR."
+
+  utter_training/ask_start_time:
+  - text: "It starts on your first working day after orientation."
+    
+  utter_training/ask_duration:
+  - text: "The training lasts about two days"
+
+  utter_training/ask_mode:
+  - text: "Most sessions are online. You’ll be notified otherwise."
+
+  utter_training/ask_mandatory:
+  - text: "Yes, it is mandatory for all new employees"
+
+  utter_it_support/ask_email_timing:
+  - text: "You’ll get access on your first day."
+
+  utter_it_support/ask_email_issue:
+  - text: "Reach out to IT support at it.support@company.com."
+
+  utter_it_support/ask_reset_password:
+  - text: "Use the self-service tool or contact IT for help."
+
+  utter_it_support/ask_vpn_setup:
+  - text: "Instructions are in your onboarding email or HR portal."
+
+  utter_it_support/ask_software_installation:
+  - text: "Raise a request via the IT ticketing system. Some tools need approval."
+
+  utter_work_schedule/ask_working_hours:
+  - text: " 9:30 AM to 6:30 PM, Monday to Friday."
+
+  utter_work_schedule/ask_remote_work_policy:
+  - text: "Depends on your team. Check with your manager or HR."
+
+  utter_work_schedule/ask_log_hours:
+  - text: "Yes, via the company’s time-tracking system"
+
+  utter_orientation/ask_preparation:
+  - text: "Make sure you have internet access and necessary documents."
+  
+  utter_hr_portal/ask_features:
+  - text: "Submit documents, enroll in benefits, view policies, update details."
+
+  utter_hr_portal/ask_login_issue:
+  - text: "Try resetting your password or contacting HR support."
+
+  utter_hr_portal/ask_access:
+  - text: "Your credentials will be emailed to you on your first day."
+
+  utter_company_policies/ask_leave_policy:
+  - text: "Eligible for PTO after one month. Full details in the HR portal."
+
+  utter_company_policies/ask_where_to_find:
+  - text: "You can find them in the Resources section of the HR portal."
+
+  utter_company_policies/ask_location:
+  - text: "HR portal > Resources/Documents section."
+
+  utter_company_policies/ask_dress_code:
+  - text: "Smart casuals are expected unless otherwise communicated."
+
+  utter_company_policies/ask_travel_reimbursement:
+  - text: "Submit official bills through the HR portal."
+
+  utter_leave/ask_entitlement:
+  - text: "20 days annually including sick and casual leave."
+
+  utter_leave/ask_how_to_apply:
+  - text: "Use the HR portal to submit your leave request."
+
+  utter_leave/ask_sick_leave_policy:
+  - text: "Yes, if it exceeds two days. Upload it in the portal."
+
+  utter_leave/ask_carry_forward:
+  - text: "Yes, up to 5 days can be carried over to the next year."
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

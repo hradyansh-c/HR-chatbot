@@ -1,0 +1,506 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+
+- intent: mood_great
+  examples: |
+    - perfect
+    - great
+    - amazing
+    - feeling like a king
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I am amazing
+    - I am going to save the world
+    - super stoked
+    - extremely good
+    - so so perfect
+    - so good
+    - so perfect
+
+- intent: mood_unhappy
+  examples: |
+    - my day was horrible
+    - I am sad
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+
+- intent: payroll
+  examples: |
+    - Are bonuses part of the compensation?
+    - Does the company offer performance bonuses?
+    - How are bonuses calculated here?
+    - When are bonuses usually paid out?
+    - Is the bonus based on my appraisal?
+    - Am I eligible for a bonus during my probation?
+    - Where can I check the bonus structure?
+    - Do team members get the same bonus amount?
+    - Are bonuses fixed or variable?
+ 
+
+- intent: employee_id/ask_get_timing
+  examples: |
+    - When will I get my employee ID?
+    - When do I receive my employee ID and login info?
+    - Will I get my employee ID on the joining day?
+    - When exactly will my employee ID be given to me?
+    - Do I receive my employee credentials during onboarding?
+    - On which day will I get my employee ID?
+    - Will my employee ID be provided during orientation?
+    - Do I get login credentials along with my ID?
+    - When do new hires get their ID and login details?
+    - Will the company give me my ID on the first day?
+
+- intent: employee_id/ask_collection_method
+  examples: |
+    - How do I collect my ID card?
+    - Where do I pick up my company ID card?
+    - Who gives me my employee ID card?
+    - What is the process to get my ID card?
+    - When and where will I receive my ID card from the company?
+    - Is there a place I need to go to collect my ID?
+    - Will HR hand over the ID card to me?
+    - Can I collect my ID card from the reception?
+    - Do I need to sign anything to receive my ID card?
+    - How will I get my physical employee ID card?
+
+- intent: employee_id/ask_report_lost
+  examples: |
+    - What should I do if I lose my employee ID?
+    - I lost my employee ID, what now?
+    - How do I report a lost employee ID card?
+    - Who should I contact if I misplaced my ID card?
+    - I can't find my employee ID—what should I do?
+    - My ID card is missing, who do I inform?
+    - I think I lost my company ID, what are the steps?
+    - What happens if I lose my employee ID?
+    - Where do I report a lost ID card?
+    - Can I request a new ID if I lost mine?
+
+- intent: documents/ask_required_docs
+  examples: |
+    - Which documents should I carry on joining day?
+    - What documents are needed on the first day?
+    - What should I bring with me when I join?
+    - Are there any documents I need to submit on joining day?
+    - Which papers do I need to carry when I report to work?
+    - Do I need to bring any documents on my first working day?
+    - What all documents should I have ready for Day 1?
+    - Could you tell me what documents are required for onboarding?
+    - Are physical copies of documents required on joining?
+    - What documents should I prepare before my first day?
+
+- intent: documents/ask_submission_method
+  examples: |
+    - Is it possible to upload the documents online?
+    - Can I submit my documents through the portal?
+    - Is there an option to upload documents digitally?
+    - Do I need to upload the documents online before joining?
+    - Where do I upload my joining documents?
+    - Can I complete document submission online?
+    - Is document submission done through email or portal?
+    - Should I upload my documents before the joining date?
+    - Do I have to scan and upload the documents myself?
+    - Is there a link where I can upload my joining documents?
+
+- intent: documents/ask_upload_issue
+  examples: |
+    - The document upload isn’t working. Any advice?
+    - I'm facing issues uploading my documents. What should I do?
+    - Unable to upload my files on the portal. Any suggestions?
+    - The upload keeps failing. Who can help?
+    - What can I do if the document upload isn't going through?
+    - I'm having trouble submitting my documents online. Any fix?
+    - Upload button is not responding—what do I do?
+    - My document size is too large and won’t upload. Help?
+    - Portal says error during upload. How do I resolve it?
+    - The HR portal is crashing when I try to upload documents.
+
+- intent: training/ask_start_time
+  examples: |
+    - When is the training scheduled to begin?
+    - What time does the onboarding training start?
+    - When do training sessions commence?
+    - On which day will the training program begin?
+    - When will I start my training?
+    - Is the training on the first day itself?
+    - Does training begin immediately after joining?
+    - When does the induction training start?
+    - Is training on Day 1 or later?
+    - What is the date and time of the training kickoff?
+
+- intent: training/ask_duration
+  examples: |
+    - How long does the initial training continue?
+    - What is the duration of the training period?
+    - For how many days is the training?
+    - How many weeks will the training go on?
+    - How long will I be in training before real work starts?
+    - Is training a one-week or two-week process?
+    - Can you tell me how long the training will last?
+    - Will the training last more than a week?
+    - Is the training spread over several days?
+    - When does the training end?
+
+- intent: training/ask_mode
+  examples: |
+    - Will my training be conducted virtually or in person?
+    - Is onboarding training online or offline?
+    - Do I need to come to the office for training?
+    - Is the training remote or on-site?
+    - Will training happen through video calls?
+    - Will I attend training from home?
+    - How is the training delivered—in-person or online?
+    - Is it mandatory to be in office for training sessions?
+    - Will training take place on Microsoft Teams or Zoom?
+    - Is the training classroom-based or virtual?
+
+- intent: training/ask_mandatory
+  examples: |
+    - Is onboarding training compulsory?
+    - Do I have to attend all training sessions?
+    - Is it mandatory to complete the training?
+    - Can I skip training if I already know the content?
+    - Is training optional or required?
+    - Will I get in trouble if I miss training?
+    - Am I expected to attend the full training program?
+    - Is it okay to miss a session during training?
+    - Will training be marked for attendance?
+    - Do all new hires need to attend the training?
+
+- intent: it_support/ask_email_timing
+  examples: |
+    - When do I receive access to my email?
+    - Will I get my email access on the first day?
+    - When will my company email be activated?
+    - Do I get my email ID before joining?
+    - Is my email access provided during orientation?
+    - On which day will I be able to use my official email?
+    - When can I start using my company email?
+    - When is the email account created for new employees?
+    - When will I get login credentials for my email?
+    - Do I receive my email account details before onboarding?
+
+- intent: it_support/ask_email_issue
+  examples: |
+    - I can’t log into my email. Who can help?
+    - My email is not working.
+    - I’m having trouble accessing my email.
+    - I am locked out of my email account.
+    - My email login keeps failing.
+    - I get an error when trying to sign in to my email.
+    - Who should I contact for email access issues?
+    - The company email is not opening.
+    - I can’t access my Outlook account.
+    - What should I do if my company email won’t open?
+
+- intent: it_support/ask_reset_password
+  examples: |
+    - What should I do if I forget my email password?
+    - How do I reset my email password?
+    - I forgot my system password. What should I do?
+    - I need to recover my email password.
+    - Can someone help me reset my login credentials?
+    - How do I change my company email password?
+    - I can’t remember my email password. What now?
+    - How do I retrieve my forgotten password?
+    - What’s the process for resetting my system credentials?
+    - I lost access to my email because I forgot the password.
+
+- intent: it_support/ask_vpn_setup
+  examples: |
+    - How do I set up VPN access?
+    - What is the process to configure VPN?
+    - Where can I find VPN setup instructions?
+    - How do I connect to the company VPN?
+    - I need help setting up VPN on my laptop.
+    - Who can guide me through VPN installation?
+    - Is VPN setup included in the onboarding email?
+    - How do I access internal tools via VPN?
+    - How to log in through the VPN?
+    - Where can I download the VPN client?
+
+- intent: it_support/ask_software_installation
+  examples: |
+    - How do I install required software?
+    - How do I get access to work software?
+    - Who installs the company software on my system?
+    - Where can I download the approved tools?
+    - Is there a process for software installation?
+    - Do I need approval to install apps on my office laptop?
+    - How do I request software setup?
+    - Can I install tools myself or should I raise a request?
+    - What’s the procedure to install company-approved software?
+    - How do I raise a ticket for software installation?
+
+- intent: work_schedule/ask_working_hours
+  examples: |
+    - What are the normal office hours?
+    - What are the official working hours?
+    - When does the workday start and end?
+    - What’s the daily schedule?
+    - What time should we log in and log out?
+    - What is the standard work timing?
+    - What are the company’s office hours?
+    - What are the general working hours?
+    - What hours are we expected to work?
+    - What is the shift timing?
+
+- intent: work_schedule/ask_remote_work_policy
+  examples: |
+    - Is working from home allowed?
+    - Do we have a work-from-home policy?
+    - Am I allowed to work from home?
+    - How do I request wfh?
+    - Can I permanently work remotely?
+    - Is hybrid work allowed?
+    - Who approves work-from-home requests?
+    - What’s the policy on remote work?
+    - Can I work from home on some days?
+    - Is remote work possible for my role?
+
+- intent: work_schedule/ask_log_hours
+  examples: |
+    - Do we need to track our work time?
+    - Is time tracking mandatory?
+    - How do I log my hours?
+    - Do we need to record working hours daily?
+    - Is there a timesheet we need to fill?
+    - How does the company track attendance?
+    - Do we use a time-tracking tool?
+    - Should we log our login/logout time?
+    - Where do I enter my work hours?
+    - Is there a system to report hours worked?
+
+- intent: orientation/ask_preparation
+  examples: |
+    - Anything to prepare for orientation day?
+    - Do I need to get ready for orientation?
+    - What should I have ready for orientation?
+    - Is there anything I need to do before orientation?
+    - How can I prepare for orientation?
+    - What should I carry for the orientation?
+    - Do I need to bring anything for the orientation session?
+    - Should I keep anything in mind before attending orientation?
+    - Is there a checklist for orientation day?
+    - What is required from me for orientation?
+
+- intent: hr_portal/ask_features
+  examples: |
+    - What can I do on the HR portal?
+    - What features are available on the HR portal?
+    - What are the functionalities of the HR portal?
+    - What services does the HR portal offer?
+    - What tasks can be performed on the HR portal?
+    - What information is accessible through the HR portal?
+    - What options are available on the HR platform?
+    - What actions can employees take through the HR portal?
+    - What kind of tools or features does the HR system provide?
+    - Can you list the available sections on the HR portal?
+
+- intent: hr_portal/ask_login_issue
+  examples: |
+    - I can't log in to the HR portal. What should I do?
+    - I'm having trouble logging in to the HR portal.
+    - Why can't I access the HR portal?
+    - I'm facing login issues with the HR portal.
+    - The HR portal login isn't working — any help?
+    - I forgot my password for the HR portal — how do I reset it?
+    - I'm unable to log into my HR account.
+    - My HR portal credentials aren't working.
+    - The login page isn't loading. What should I do?
+    - Who should I contact if I can’t access the HR portal?
+
+- intent: hr_portal/ask_access
+  examples: |
+    - How do I log into the HR portal?
+    - Where do I get access to the HR system?
+    - When will I receive my HR portal credentials?
+    - How can I access the company HR portal?
+    - Where can I log in to view my HR info?
+    - Who provides login access to the HR portal?
+    - Do I need credentials to access the HR dashboard?
+    - Is the HR portal link shared before joining?
+    - Can I access the HR portal before my first day?
+    - What’s the website for logging into the HR system?
+
+- intent: company_policies/ask_leave_policy
+  examples: |
+    - What kind of leave policy is in place?
+    - How many leaves am I allowed each year?
+    - Can you explain the company’s leave policy?
+    - What are the different types of leave I can take?
+    - Are there any restrictions on when I can apply for leave?
+    - What’s the paid time off structure?
+    - Is casual leave different from sick leave?
+    - Does leave accumulate over time?
+    - Where can I find the complete leave policy?
+
+- intent: company_policies/ask_where_to_find
+  examples: |
+    - Where are all the HR policies located?
+    - Where can I go to read the company rules?
+    - How can I view the company policies?
+    - Is there a location for all employee-related policies?
+    - Where do I look up HR policies and guidelines?
+    - Can I find company policies in the HR portal?
+    - What section in the HR site has policies?
+    - Where are documents related to policies stored?
+    - How do I access documents like leave or conduct policies?
+
+- intent: company_policies/ask_location
+  examples: |
+    - What’s the location of all HR documents?
+    - Which folder has the policy files?
+    - Where exactly are the company policies stored?
+    - Can you point me to the HR policy location?
+    - Where do I find policies related to work and behavior?
+    - Are the policies saved in the Resources section?
+    - Where do I locate official company guidelines?
+    - In which section of the HR portal are the policies listed?
+    - Where is the HR policy PDF available?
+
+- intent: company_policies/ask_dress_code
+  examples: |
+    - Is there a dress code at work?
+    - What should I wear to the office?
+    - Are there any clothing rules for employees?
+    - Is formal attire mandatory at work?
+    - What’s the expected dress code during office hours?
+    - Are jeans allowed in the office?
+    - Do we have any casual dress days?
+    - Is the dress code the same for everyone?
+    - Do I need to wear company-branded clothing?
+
+- intent: company_policies/ask_travel_reimbursement
+  examples: |
+    - What is the travel reimbursement policy?
+    - Can I get reimbursed for work-related travel?
+    - How do I claim travel expenses?
+    - Are travel costs covered by the company?
+    - Where do I upload my travel bills for reimbursement?
+    - Is there a process for getting travel reimbursements?
+    - What kind of travel expenses are reimbursable?
+    - Who approves my travel reimbursements?
+    - Do I need to submit receipts for travel claims?
+    - Is there a deadline for travel reimbursement claims?
+
+- intent: leave/ask_entitlement
+  examples: |
+    - What’s the annual leave entitlement?
+    - How many paid leave days do we get?
+    - What are the total leave days for a year?
+    - Does everyone get the same number of leaves?
+    - Is there a limit to the number of leaves in a year?
+    - Are public holidays included in our leave count?
+    - Can I see my leave balance somewhere?
+    - How are leave entitlements calculated?
+    - Is sick leave separate from earned leave?
+    - What kind of leaves am I entitled to?
+
+- intent: leave/ask_how_to_apply
+  examples: |
+    - Where do I apply for leave?
+    - How can I request a day off?
+    - What’s the process to apply for leave?
+    - Do I apply for leave through the portal?
+    - How do I apply for a sick or vacation day?
+    - Can I email HR to apply for leave?
+    - Is manager approval required for leave?
+    - Can I apply for leave from my phone?
+    - Is there an app to manage my leaves?
+    - What section of the portal handles leave applications?
+
+- intent: leave/ask_sick_leave_policy
+  examples: |
+    - Do I need a doctor note for sick leave?
+    - What’s the rule for taking sick leave?
+    - Is medical documentation required for sick leave?
+    - How long can I take sick leave without a certificate?
+    - When do I need to upload a doctor's note?
+    - Can I take sick leave without informing my manager?
+    - Are there restrictions on taking sick leave?
+    - Do sick leaves get deducted from paid leaves?
+    - Can I apply for sick leave retroactively?
+    - How is sick leave tracked?
+
+- intent: leave/ask_carry_forward
+  examples: |
+    - Can I carry forward my unused leave?
+    - How many leave days can be rolled over?
+    - What happens to unused leave at year-end?
+    - Is there a carry-forward limit for leaves?
+    - Can I save my leave for the next year?
+    - Does carry-forward leave expire?
+    - Where can I check my carried-forward balance?
+    - Can sick leave be carried forward too?
+    - Are there restrictions on carried-over leave?
+    - Can I encash carried-forward leave?
+
+
+

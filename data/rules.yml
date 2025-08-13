@@ -1,0 +1,63 @@
+version: "3.1"
+
+rules:
+
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Say 'I am a bot' anytime the user challenges
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: "respond to employeeid"
+  steps:
+  - intent: employee_id
+  - action: utter_employee_id
+
+- rule: "respond to documents"
+  steps:
+  - intent: documents
+  - action: utter_documents
+
+- rule: "respond to training"
+  steps:
+  - intent: training
+  - action: utter_training
+
+- rule: "respond to it support"
+  steps:
+  - intent: it_support
+  - action: utter_it_support
+
+- rule: "respond to work schedule"
+  steps:
+  - intent: work_schedule
+  - action: utter_work_schedule
+
+- rule: "respond to hr portal"
+  steps:
+  - intent: hr_portal
+  - action: utter_hr_portal
+
+- rule: "respond to company policies"
+  steps:
+  - intent: company_policies
+  - action: utter_company_policies
+
+- rule: "respond to leave"
+  steps:
+  - intent: leave
+  - action: utter_leave
+
+- rule: "respond to payroll"
+  steps:
+  - intent: payroll
+  - action: utter_payroll
+
+- rule: "respond to orientation"
+  steps:
+  - intent: orientation
+  - action: utter_orientation
